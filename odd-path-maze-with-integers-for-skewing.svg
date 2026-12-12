@@ -1,0 +1,241 @@
+<svg width="1000" height="2000" viewBox="0 0 12 24" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .label {
+      font: 0.5px sans-serif;
+      fill: red;
+    }
+  </style>
+  <defs>
+    <polygon id="triangle" points="0.01,0.02 0.01,0.99 0.98,0.99" />
+    <mask id="triangle-hole">
+      <rect x="0" y="0" width="1" height="1" fill="white" />
+      <polygon points="0.1,0.2 0.1,0.9 0.8,0.9" fill="black" />
+    </mask>
+    <use id="wall" href="#triangle" fill="grey" />
+    <use id="inverted-wall" href="#wall" fill="grey" transform="rotate(180,0.5,0.5)" />
+    <use id="floor" href="#triangle" fill="grey" mask="url(#triangle-hole)" />
+    <use id="inverted-floor" href="#floor" transform="rotate(180,0.5,0.5)" />
+  </defs>
+  <g id="square">
+    <use href="#floor" />
+    <use href="#inverted-floor" />
+    <use href="#wall" x="1" />
+    <use href="#inverted-wall" x="1" />
+    <use href="#wall" x="2" />
+    <use href="#inverted-wall" x="2" />
+    <use href="#floor" x="3" />
+    <use href="#inverted-floor" x="3" />
+    <use href="#floor" x="4" />
+    <use href="#inverted-floor" x="4" />
+    <use href="#floor" x="5" />
+    <use href="#inverted-floor" x="5" />
+    <use href="#floor" x="6" />
+    <use href="#floor" x="0" y="1" />
+    <use href="#inverted-floor" x="0" y="1" />
+    <use href="#floor" x="1" y="1" />
+    <use href="#inverted-floor" x="1" y="1" />
+    <use href="#floor" x="2" y="1" />
+    <use href="#inverted-floor" x="2" y="1" />
+    <use href="#floor" x="3" y="1" />
+    <use href="#inverted-floor" x="3" y="1" />
+    <use href="#wall" x="4" y="1" />
+    <use href="#inverted-wall" x="4" y="1" />
+    <use href="#wall" x="5" y="1" />
+    <use href="#inverted-wall" x="5" y="1" />
+    <use href="#floor" x="6" y="1" />
+    <use href="#inverted-floor" x="6" y="1" />
+    <use href="#wall" x="7" y="1" />
+    <use href="#floor" x="0" y="2" />
+    <use href="#inverted-floor" x="0" y="2" />
+    <use href="#wall" x="1" y="2" />
+    <use href="#inverted-wall" x="1" y="2" />
+    <use href="#wall" x="2" y="2" />
+    <use href="#inverted-wall" x="2" y="2" />
+    <use href="#floor" x="3" y="2" />
+    <use href="#inverted-floor" x="3" y="2" />
+    <use href="#floor" x="4" y="2" />
+    <use href="#inverted-floor" x="4" y="2" />
+    <use href="#floor" x="5" y="2" />
+    <use href="#inverted-wall" x="5" y="2" />
+    <use href="#wall" x="6" y="2" />
+    <use href="#inverted-floor" x="6" y="2" />
+    <use href="#floor" x="7" y="2" />
+    <use href="#inverted-wall" x="7" y="2" />
+    <use href="#wall" x="8" y="2" />
+    <use href="#floor" x="0" y="3" />
+    <use href="#inverted-floor" x="0" y="3" />
+    <use href="#floor" x="1" y="3" />
+    <use href="#inverted-floor" x="1" y="3" />
+    <use href="#floor" x="2" y="3" />
+    <use href="#inverted-floor" x="2" y="3" />
+    <use href="#floor" x="3" y="3" />
+    <use href="#inverted-floor" x="3" y="3" />
+    <use href="#wall" x="4" y="3" />
+    <use href="#inverted-wall" x="4" y="3" />
+    <use href="#wall" x="5" y="3" />
+    <use href="#inverted-floor" x="5" y="3" />
+    <use href="#floor" x="6" y="3" />
+    <use href="#inverted-wall" x="6" y="3" />
+    <use href="#floor" x="7" y="3" />
+    <use href="#inverted-floor" x="7" y="3" />
+    <use href="#floor" x="8" y="3" />
+    <use href="#inverted-floor" x="8" y="3" />
+    <use href="#floor" x="9" y="3" />
+    <use href="#floor" x="0" y="4" />
+    <use href="#inverted-floor" x="0" y="4" />
+    <use href="#wall" x="1" y="4" />
+    <use href="#inverted-wall" x="1" y="4" />
+    <use href="#wall" x="2" y="4" />
+    <use href="#inverted-wall" x="2" y="4" />
+    <use href="#wall" x="3" y="4" />
+    <use href="#inverted-floor" x="3" y="4" />
+    <use href="#floor" x="4" y="4" />
+    <use href="#inverted-wall" x="4" y="4" />
+    <use href="#wall" x="5" y="4" />
+    <use href="#inverted-wall" x="5" y="4" />
+    <use href="#floor" x="6" y="4" />
+    <use href="#inverted-floor" x="6" y="4" />
+    <use href="#wall" x="7" y="4" />
+    <use href="#inverted-wall" x="7" y="4" />
+    <use href="#floor" x="8" y="4" />
+    <use href="#inverted-floor" x="8" y="4" />
+    <use href="#wall" x="9" y="4" />
+    <use href="#inverted-wall" x="9" y="4" />
+    <use href="#floor" x="10" y="4" />
+    <use href="#wall" x="0" y="5" />
+    <use href="#inverted-floor" x="0" y="5" />
+    <use href="#floor" x="1" y="5" />
+    <use href="#inverted-wall" x="1" y="5" />
+    <use href="#wall" x="2" y="5" />
+    <use href="#inverted-wall" x="2" y="5" />
+    <use href="#floor" x="3" y="5" />
+    <use href="#inverted-floor" x="3" y="5" />
+    <use href="#floor" x="4" y="5" />
+    <use href="#inverted-floor" x="4" y="5" />
+    <use href="#floor" x="5" y="5" />
+    <use href="#inverted-floor" x="5" y="5" />
+    <use href="#floor" x="6" y="5" />
+    <use href="#inverted-floor" x="6" y="5" />
+    <use href="#floor" x="7" y="5" />
+    <use href="#inverted-floor" x="7" y="5" />
+    <use href="#floor" x="8" y="5" />
+    <use href="#inverted-floor" x="8" y="5" />
+    <use href="#floor" x="9" y="5" />
+    <use href="#inverted-floor" x="9" y="5" />
+    <use href="#floor" x="10" y="5" />
+    <use href="#inverted-floor" x="10" y="5" />
+    <use href="#wall" x="11" y="5" />
+    <use href="#inverted-wall" x="0" y="6" />
+    <use href="#floor" x="1" y="6" />
+    <use href="#inverted-floor" x="1" y="6" />
+    <use href="#floor" x="2" y="6" />
+    <use href="#inverted-floor" x="2" y="6" />
+    <use href="#floor" x="3" y="6" />
+    <use href="#inverted-floor" x="3" y="6" />
+    <use href="#wall" x="4" y="6" />
+    <use href="#inverted-floor" x="4" y="6" />
+    <use href="#floor" x="5" y="6" />
+    <use href="#inverted-wall" x="5" y="6" />
+    <use href="#wall" x="6" y="6" />
+    <use href="#inverted-floor" x="6" y="6" />
+    <use href="#floor" x="7" y="6" />
+    <use href="#inverted-wall" x="7" y="6" />
+    <use href="#wall" x="8" y="6" />
+    <use href="#inverted-floor" x="8" y="6" />
+    <use href="#floor" x="9" y="6" />
+    <use href="#inverted-wall" x="9" y="6" />
+    <use href="#floor" x="10" y="6" />
+    <use href="#inverted-floor" x="10" y="6" />
+    <use href="#floor" x="11" y="6" />
+    <use href="#inverted-floor" x="11" y="6" />
+    <use href="#inverted-wall" x="1" y="7" />
+    <use href="#floor" x="2" y="7" />
+    <use href="#inverted-wall" x="2" y="7" />
+    <use href="#floor" x="3" y="7" />
+    <use href="#inverted-floor" x="3" y="7" />
+    <use href="#floor" x="4" y="7" />
+    <use href="#inverted-wall" x="4" y="7" />
+    <use href="#wall" x="5" y="7" />
+    <use href="#inverted-floor" x="5" y="7" />
+    <use href="#floor" x="6" y="7" />
+    <use href="#inverted-floor" x="6" y="7" />
+    <use href="#floor" x="7" y="7" />
+    <use href="#inverted-floor" x="7" y="7" />
+    <use href="#floor" x="8" y="7" />
+    <use href="#inverted-wall" x="8" y="7" />
+    <use href="#floor" x="9" y="7" />
+    <use href="#inverted-floor" x="9" y="7" />
+    <use href="#wall" x="10" y="7" />
+    <use href="#inverted-floor" x="10" y="7" />
+    <use href="#floor" x="11" y="7" />
+    <use href="#inverted-wall" x="11" y="7" />
+    <use href="#inverted-floor" x="2" y="8" />
+    <use href="#floor" x="3" y="8" />
+    <use href="#inverted-floor" x="3" y="8" />
+    <use href="#wall" x="4" y="8" />
+    <use href="#inverted-floor" x="4" y="8" />
+    <use href="#floor" x="5" y="8" />
+    <use href="#inverted-wall" x="5" y="8" />
+    <use href="#wall" x="6" y="8" />
+    <use href="#inverted-wall" x="6" y="8" />
+    <use href="#wall" x="7" y="8" />
+    <use href="#inverted-wall" x="7" y="8" />
+    <use href="#floor" x="8" y="8" />
+    <use href="#inverted-floor" x="8" y="8" />
+    <use href="#floor" x="9" y="8" />
+    <use href="#inverted-floor" x="9" y="8" />
+    <use href="#floor" x="10" y="8" />
+    <use href="#inverted-floor" x="10" y="8" />
+    <use href="#floor" x="11" y="8" />
+    <use href="#inverted-floor" x="11" y="8" />
+    <use href="#inverted-wall" x="3" y="9" />
+    <use href="#floor" x="4" y="9" />
+    <use href="#inverted-floor" x="4" y="9" />
+    <use href="#floor" x="5" y="9" />
+    <use href="#inverted-floor" x="5" y="9" />
+    <use href="#floor" x="6" y="9" />
+    <use href="#inverted-floor" x="6" y="9" />
+    <use href="#floor" x="7" y="9" />
+    <use href="#inverted-floor" x="7" y="9" />
+    <use href="#floor" x="8" y="9" />
+    <use href="#inverted-floor" x="8" y="9" />
+    <use href="#floor" x="9" y="9" />
+    <use href="#inverted-wall" x="9" y="9" />
+    <use href="#wall" x="10" y="9" />
+    <use href="#inverted-wall" x="10" y="9" />
+    <use href="#wall" x="11" y="9" />
+    <use href="#inverted-wall" x="11" y="9" />
+    <use href="#inverted-floor" x="4" y="10" />
+    <use href="#floor" x="5" y="10" />
+    <use href="#inverted-wall" x="5" y="10" />
+    <use href="#wall" x="6" y="10" />
+    <use href="#inverted-wall" x="6" y="10" />
+    <use href="#wall" x="7" y="10" />
+    <use href="#inverted-wall" x="7" y="10" />
+    <use href="#floor" x="8" y="10" />
+    <use href="#inverted-floor" x="8" y="10" />
+    <use href="#wall" x="9" y="10" />
+    <use href="#inverted-floor" x="9" y="10" />
+    <use href="#floor" x="10" y="10" />
+    <use href="#inverted-wall" x="10" y="10" />
+    <use href="#floor" x="11" y="10" />
+    <use href="#inverted-floor" x="11" y="10" />
+    <use href="#inverted-floor" x="5" y="11" />
+    <use href="#floor" x="6" y="11" />
+    <use href="#inverted-floor" x="6" y="11" />
+    <use href="#floor" x="7" y="11" />
+    <use href="#inverted-floor" x="7" y="11" />
+    <use href="#floor" x="8" y="11" />
+    <use href="#inverted-floor" x="8" y="11" />
+    <use href="#floor" x="9" y="11" />
+    <use href="#inverted-floor" x="9" y="11" />
+    <use href="#floor" x="10" y="11" />
+    <use href="#inverted-floor" x="10" y="11" />
+    <use href="#floor" x="11" y="11" />
+    <use href="#inverted-floor" x="11" y="11" />
+  </g>
+
+  <use href="#square" y="15" transform="skewY(-30) scale(0.866025404,1)" />
+  <text class="label" x="0.1" y="17.67">A</text>
+  <text class="label" x="9.97" y="17.67">B</text>
+</svg>
