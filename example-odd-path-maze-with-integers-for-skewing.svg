@@ -5,14 +5,14 @@
     }
   </style>
   <defs>
-    <polygon id="triangle" points="0.01,0.02 0.01,0.99 0.98,0.99" />
+    <polygon id="triangle" points="0.01,0.02 0.01,0.99 0.98,0.99" fill="grey" />
     <mask id="triangle-hole">
       <rect x="0" y="0" width="1" height="1" fill="white" />
       <polygon points="0.1,0.2 0.1,0.9 0.8,0.9" fill="black" />
     </mask>
-    <use id="wall" href="#triangle" fill="grey" />
-    <use id="inverted-wall" href="#wall" fill="grey" transform="rotate(180,0.5,0.5)" />
-    <use id="floor" href="#triangle" fill="grey" mask="url(#triangle-hole)" />
+    <use id="wall" href="#triangle" />
+    <use id="inverted-wall" href="#wall" transform="rotate(180,0.5,0.5)" />
+    <use id="floor" href="#triangle" mask="url(#triangle-hole)" />
     <use id="inverted-floor" href="#floor" transform="rotate(180,0.5,0.5)" />
   </defs>
   <g id="square">
